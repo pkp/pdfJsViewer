@@ -1,0 +1,21 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 17:06+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/plugins/"
+"pdfjs-viewer-plugin/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.generic.pdfJsViewer.name"
+msgstr "PDF.JS PDF көрүүчүсү"
+
+msgid "plugins.generic.pdfJsViewer.description"
+msgstr ""
+"Бул плагин макала жана сан барактарында PDF файлдарды көрсөтүү үчүн <a href="
+"\"https://mozilla.github.io/pdf.js/\">pdf.js PDF көрүүчүсүн</a> колдонот."
